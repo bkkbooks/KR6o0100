@@ -25,50 +25,26 @@ assets:
   - {seq: 4, filename: KR6o0100_004-T.yaml, hash: 'sha256:f0bba8aa1b644e7fc28323c442a64e902497a96d9ec00bbf13a32544fa5ebbb2'}
   - {seq: 5, filename: KR6o0100_005-T.yaml, hash: 'sha256:7de3ffef48fdee508b1a9f39a40f40b93ba11bc87be634a9ade6f3e21b68fd77'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6o0100_000-T.markers.yaml, hash: 'sha256:708f8fa7bc00bf0d945b7f150e2f19a81a4067f8beaa6b6c09dcf1fcfdaa0b4f'}
-  - {seq: 2, role: markers, filename: assets/KR6o0100_002-T.markers.yaml, hash: 'sha256:28598da8f67ae280b5dd1314907a82e38133dbe2e90a2650974fc87293770756'}
-  - {seq: 3, role: markers, filename: assets/KR6o0100_003-T.markers.yaml, hash: 'sha256:71dee7bc2f21c06d179fa43a391a0a974a9877f9c301524cfdad5750fc187914'}
-  - {seq: 4, role: markers, filename: assets/KR6o0100_004-T.markers.yaml, hash: 'sha256:700f89c58b999b9fd5089136e254cf6f283b994b31e4e1baa4d44837a4c2d7f1'}
-  - {seq: 5, role: markers, filename: assets/KR6o0100_005-T.markers.yaml, hash: 'sha256:407fc369a1e395834cef09a0e814e2dedec2693dc99b12c8141cf655774a618d'}
+  - {seq: 0, role: markers, filename: assets/KR6o0100_000-T.markers.yaml, hash: 'sha256:4f8d69e0859e3cc674d1489b721cb1d75303f0ce35465d7bd8c2df098c349d21'}
+  - {seq: 2, role: markers, filename: assets/KR6o0100_002-T.markers.yaml, hash: 'sha256:1280df7322c081ed8942fbd597931ec84c08a8fd1fb83575b19a90b3122d6621'}
+  - {seq: 3, role: markers, filename: assets/KR6o0100_003-T.markers.yaml, hash: 'sha256:43ec6092cf94d61cfd2d48f5cf8f8028343bf934ab1415e9cb370259c2cf8991'}
+  - {seq: 4, role: markers, filename: assets/KR6o0100_004-T.markers.yaml, hash: 'sha256:066c714f8d003860ae679d0f6e857b62afbf146a44cf4a8511783d8b1a9d5c56'}
+  - {seq: 5, role: markers, filename: assets/KR6o0100_005-T.markers.yaml, hash: 'sha256:5374b5eee3a25fd23c25781b3761f686d372fab653f11aa61ca6ce84c410d970'}
 table_of_contents:
-- ref:
-    seq: 2
-    marker_id: KR6o0100_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 11046
+- ref: {seq: 2, marker_id: KR6o0100_T_001a-juan-start, span: [body, 0, 11046]}
   label: 大乘起信論義疏上之上
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6o0100_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 10365
+- ref: {seq: 3, marker_id: KR6o0100_T_001b-juan-start, span: [body, 0, 10365]}
   label: 大乘起信論義疏上之下
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6o0100_T_002a-juan-start
-    span:
-    - body
-    - 0
-    - 9151
+- ref: {seq: 4, marker_id: KR6o0100_T_002a-juan-start, span: [body, 0, 9151]}
   label: 大乘起信論義疏下之上
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6o0100_T_002b-juan-start
-    span:
-    - body
-    - 0
-    - 8729
+- ref: {seq: 5, marker_id: KR6o0100_T_002b-juan-start, span: [body, 0, 8729]}
   label: 大乘起信論義疏下之下
   type: juan
   level: 1
-hash: sha256:b128425f91ce6df2f0a2695905bbae23d1881d89b42a0a2ff69cc961ddfb3918
+hash: sha256:8b38a28972e95155e979f837748253c2876bef3b8ff403a1eb9a00bb692a28a5
