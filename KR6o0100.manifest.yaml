@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0100/v1
 canonical_location: https://kanripo.org/bkk/KR6o0100/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 大乘起信論義疏
   identifiers:
@@ -18,35 +18,64 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 大, label: 大, source_xml_id: wit.orig}
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
 assets:
   parts:
   - {seq: 0, filename: KR6o0100_000.yaml, hash: 'sha256:2d749154770f8288e46f3433bfeb4a26ce514fc0a8e975dcb3433b067ffa8d7d'}
-  - {seq: 2, filename: KR6o0100_002.yaml, hash: 'sha256:81c2f98dc6831b5b0f7645486caf06e97e3fda6c145e8ac007864da40dcdae63'}
-  - {seq: 3, filename: KR6o0100_003.yaml, hash: 'sha256:5234ca69bab2e5685cd7f42d1a12955836851bd0d696790da3ba41175a576422'}
-  - {seq: 4, filename: KR6o0100_004.yaml, hash: 'sha256:f0bba8aa1b644e7fc28323c442a64e902497a96d9ec00bbf13a32544fa5ebbb2'}
-  - {seq: 5, filename: KR6o0100_005.yaml, hash: 'sha256:7de3ffef48fdee508b1a9f39a40f40b93ba11bc87be634a9ade6f3e21b68fd77'}
+  - {seq: 2, filename: KR6o0100_002.yaml, hash: 'sha256:2568b46121b2bbd3aef3ce637fbacb17d7d68aa782986d097411d41c567b4516'}
+  - {seq: 3, filename: KR6o0100_003.yaml, hash: 'sha256:6e44b714529c2eaa3418715c87e8867d8cf57a049862fb273d97a81b5490e78f'}
+  - {seq: 4, filename: KR6o0100_004.yaml, hash: 'sha256:bfe6c031b9c9117d3df6086c936cb476f5096feae69fbc39387768b2dc5a67e5'}
+  - {seq: 5, filename: KR6o0100_005.yaml, hash: 'sha256:2cb657537049c5914763454421dc90cbc0dd13083d24bab5468630e5655629d8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0100_000.markers.yaml, hash: 'sha256:36a1ad0d1408a186f49a1dc8759b6357807e08cd9fe5b8d8745ed438abd83fb1'}
-  - {seq: 2, role: markers, filename: assets/KR6o0100_002.markers.yaml, hash: 'sha256:efd73d441dd18d1536741d43d157078b14427eeae5dcb6c60afe90d9019315b3'}
-  - {seq: 3, role: markers, filename: assets/KR6o0100_003.markers.yaml, hash: 'sha256:fa5943ba59ad521e3c2d31b25ba47d910274e49287a7e3485deb2e32868f414b'}
-  - {seq: 4, role: markers, filename: assets/KR6o0100_004.markers.yaml, hash: 'sha256:efb3f9d85fac9ffb0704bafe0cc3cd2dae21c5eaeeb3d21b3e6c3ece19e39557'}
-  - {seq: 5, role: markers, filename: assets/KR6o0100_005.markers.yaml, hash: 'sha256:df7d7bfb309004bec2d622fc6ce43b25053b853cfaed1330db26f3e69a6bede8'}
+  - {seq: 2, role: markers, filename: assets/KR6o0100_002.markers.yaml, hash: 'sha256:e382dd9ce73906c65fbb3792a53fad62f04e6f3f32adb030a3be650d52f751b1'}
+  - {seq: 3, role: markers, filename: assets/KR6o0100_003.markers.yaml, hash: 'sha256:1bbc64c07334e49be8c62c8af4a22cbee55e652d288ff01689614081902f2729'}
+  - {seq: 4, role: markers, filename: assets/KR6o0100_004.markers.yaml, hash: 'sha256:356176c72eddd05d1fdb0d6b4ee615cd3d46948748374a60690f2c4d80722979'}
+  - {seq: 5, role: markers, filename: assets/KR6o0100_005.markers.yaml, hash: 'sha256:554452afc2a336f5e01c8b9d0c3d08f624ca4eceac7bde0923f843fd7c906c1d'}
 table_of_contents:
-- ref: {seq: 2, marker_id: KR6o0100_T_001a-juan-start, span: [body, 0, 11046]}
+- ref:
+    seq: 2
+    marker_id: KR6o0100_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 11046
   label: 大乘起信論義疏上之上
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6o0100_T_001b-juan-start, span: [body, 0, 10365]}
+- ref:
+    seq: 3
+    marker_id: KR6o0100_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 10365
   label: 大乘起信論義疏上之下
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6o0100_T_002a-juan-start, span: [body, 0, 9151]}
+- ref:
+    seq: 4
+    marker_id: KR6o0100_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 9151
   label: 大乘起信論義疏下之上
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6o0100_T_002b-juan-start, span: [body, 0, 8729]}
+- ref:
+    seq: 5
+    marker_id: KR6o0100_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 8729
   label: 大乘起信論義疏下之下
   type: juan
   level: 1
-hash: sha256:029504cffc21c7154284d1b31d392a52116fedbb592ff2685b5e5781666c9417
+hash: sha256:1c71e46bb400db3ed7f04b6883d803aea2112fe71ef373c19c20fa36c5acbfd8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
